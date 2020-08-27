@@ -16,5 +16,9 @@ Testauksessa tarvittavat palvelimet käyttävät osotteita `192.168.196.0/24`. N
 
 Verkon IP-osoitteen vaihtamiseen tarvitaam pääkäyttöoikeudet.
 
+## Käyttöjärjestelmä:
+Windows 10 Pro Edition 2004 versio.
+
+
 ![Kuvassa näkyy IP-osoitteen asetus](https://github.com/38057/Testausharjoitus/blob/master/Docs/Pictures/Verkkoasetukset.png.png)
 

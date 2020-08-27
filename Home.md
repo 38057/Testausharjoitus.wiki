@@ -14,4 +14,7 @@ Testauksessa tarvittavat palvelimet käyttävät osotteita `192.168.196.0/24`. N
 
 ![Kuvassa näkyy Virtual Networkin asetus ikkuna](https://github.com/38057/Testausharjoitus/blob/master/Docs/Pictures/VirtualNetworkEditor.png.png)
 
+Verkon IP-osoitteen vaihtamiseen tarvitaam pääkäyttöoikeudet.
+
 ![Kuvassa näkyy IP-osoitteen asetus](https://github.com/38057/Testausharjoitus/blob/master/Docs/Pictures/Verkkoasetukset.png.png)
+

@@ -8,3 +8,8 @@ Testausympäristö on virtualisoitu Windows 10 työasemna. Virtuaalikoneen asetu
 | Prossessori määrä | 2 |
 | Levytila | 60 GB |
 | Verkko | NAT 192.168.196.0/24 |
+
+## NAT verkon asetukset:
+Testauksessa tarvittavat palvelimet käyttävät osotteita `192.168.196.0/24`. NAT-verkon IP-osoite voidaan muuttaa VMwaren `Edit`- valikosta avaamalla `Network Editor`.
+
+ 
